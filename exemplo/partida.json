@@ -1,0 +1,9 @@
+{
+  "windKmh": 14,
+  "windDir": "head",
+  "sun": "front",
+  "sideOutPct": 58,
+  "attackPct": 46,
+  "opponent": "floatServe",
+  "pairStyle": "blockerDefender"
+}
